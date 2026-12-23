@@ -21,7 +21,7 @@
 </p>
 
   <div align="center">
-    <sub> you may call me by any name you desire <br> i use it/its pronouns, but you may use whatever on me <br> i am what people call angelkin, i am an angel <br> i am a mixed origin system and use 1/me and we/us interchangeably <br> i am profic, mind your own dni </sub>
+    <sub> you may call me by any name you desire <br> i use it/its pronouns, but you may use whatever on me <br> i am what people call angelkin, i am an angel <br> i am a mixed origin system and use i/me and we/us interchangeably <br> we are profic, mind your own dni </sub>
   </div>
 </details>
 
