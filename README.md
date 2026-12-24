@@ -5,15 +5,15 @@
 
 <div align="center">
   
-![image alt](https://cdn.discordapp.com/attachments/1241083790655357040/1585035893318750319/tumblr_fd776b6d3195a45ede567129e15d851d_edcfca72_1280.png?ex=6b2c3335&is=6b2ae1b5&hm=5ae1175ce0f70df11eb6d50c3db4f5361b73abfc9fa680583652283a96287036&animated=true)
+![image alt](https://64.media.tumblr.com/77b7cd269bc8e6fd395e10d11ba701f0/d3a0d5cbd3a52ae9-54/s540x810/2d282a634b3d268941abe8c0a8fb4c1db6a99010.pnj)
 
 <div align="center">
   
-![image alt](https://cdn.discordapp.com/attachments/1241083790655357040/1585037181557145773/Untitled5_20261222145113.png?ex=6b2c3468&is=6b2ae2e8&hm=3f518c54b8dbae8843cccb23dbe93056a6bf145cc78b25a5a54b3c7da1441a1a&)
+![image alt](https://64.media.tumblr.com/c56a7f1ab689eb16f93991a0952c59f3/d3a0d5cbd3a52ae9-3b/s540x810/2bdc7157881684fa5b9020ab408ed2b0f8f8bddc.pnj)
 
 <div align="center">
   
-![image alt](https://cdn.discordapp.com/attachments/1241083790655357040/1585035893318750319/tumblr_fd776b6d3195a45ede567129e15d851d_edcfca72_1280.png?ex=6b2c3335&is=6b2ae1b5&hm=5ae1175ce0f70df11eb6d50c3db4f5361b73abfc9fa680583652283a96287036&animated=true)
+![image alt](https://64.media.tumblr.com/77b7cd269bc8e6fd395e10d11ba701f0/d3a0d5cbd3a52ae9-54/s540x810/2d282a634b3d268941abe8c0a8fb4c1db6a99010.pnj)
 
 <div align="center">
 <details>
@@ -77,7 +77,7 @@
 
 </details>
 
-![image alt](https://cdn.discordapp.com/attachments/1241083790655357040/1585035893318750319/tumblr_fd776b6d3195a45ede567129e15d851d_edcfca72_1280.png?ex=6b2c3335&is=6b2ae1b5&hm=5ae1175ce0f70df11eb6d50c3db4f5361b73abfc9fa680583652283a96287036&animated=true)
+![image alt](https://64.media.tumblr.com/77b7cd269bc8e6fd395e10d11ba701f0/d3a0d5cbd3a52ae9-54/s540x810/2d282a634b3d268941abe8c0a8fb4c1db6a99010.pnj)
 
 <div align="center">
 <details>
@@ -145,6 +145,8 @@
   </div>
 </details>
 
-![image alt](https://cdn.discordapp.com/attachments/1241083790655357040/1585035893318750319/tumblr_fd776b6d3195a45ede567129e15d851d_edcfca72_1280.png?ex=6b2c3335&is=6b2ae1b5&hm=5ae1175ce0f70df11eb6d50c3db4f5361b73abfc9fa680583652283a96287036&animated=true)
+![image alt](https://64.media.tumblr.com/77b7cd269bc8e6fd395e10d11ba701f0/d3a0d5cbd3a52ae9-54/s540x810/2d282a634b3d268941abe8c0a8fb4c1db6a99010.pnj)
 
-![image alt](https://cdn.discordapp.com/attachments/1241083790655357040/1585039731807359046/Untitled5_20261222150143.png?ex=6b2c36c8&is=6b2ae548&hm=2aedee81387a0a735a98f7f8a7a68160b7db818fa309afa1f15561926a2e7a39&)
+![image alt](https://64.media.tumblr.com/3501ca23685dfbca9b96badebae6713c/d3a0d5cbd3a52ae9-51/s540x810/6546d17390553d2b79fe893c7c7c2d7a66c452bf.pnj)
+
+![image alt](https://64.media.tumblr.com/77b7cd269bc8e6fd395e10d11ba701f0/d3a0d5cbd3a52ae9-54/s540x810/2d282a634b3d268941abe8c0a8fb4c1db6a99010.pnj)
